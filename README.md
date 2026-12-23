@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hey there, I'm RavenBlaze71 🎮
 
-<!--
-**RavenBlaze71/RavenBlaze71** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer · Dart
 
-Here are some ideas to get you started:
+> Ship small, ship often. Security engineer ✌️ 🔥
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** `Python` · `PHP` · `R` · `Python & PyTorch` · `TypeScript & Node.js`
+
+### Beyond code
+
+- Enjoys home labs and guitar
+- Will happily debate editor themes
+
+### About me
+
+- 🔭 Currently building a self-hosted dashboard
+- 💬 Ask me about automation
+- 🌱 Learning Finnish and Spanish
+- 📍 Based in Canberra
+
+_Thanks for reading — feel free to look around._
